@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.contenedor{
+    width: 300px;
+    /* Margin es la distancia del borde hacia afuera */
+    /*1-.Top, bottom 2.- Right, left*/
+    margin: 0;
+    /* Padding es la distancia del borde hacia dentro */
+
+    /*Como es un solo valor, se aplica para top, botton, left y right*/
+    padding: 100px;
+    background-color: rgb(6, 31, 255);
+}
+
+h1{
+    text-align:center;
+}
+
+input{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.boton-formulario{
+    width: 100%;
+    background-color: rgb(131, 8, 168);
+    color:#fff;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+}
+
+.premio-mayor{
+    font-family: 'Courier New', Courier, monospace;
+    color: #f6d900;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.segundo-premio{
+    font-family: 'Courier New', Courier, monospace;
+    color: #04fa00;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.tercer-premio{
+    font-family: 'Courier New', Courier, monospace;
+    color: #ef0aba;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.imagen-cheems{
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
